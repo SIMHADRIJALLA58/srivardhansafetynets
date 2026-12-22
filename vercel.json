@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "srivardhansafetynets.vercel.app"
+        }
+      ],
+      "destination": "https://srivardhansafetynets.in/$1",
+      "permanent": true
+    }
+  ]
+}
