@@ -380,7 +380,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
         const whatsappMessage =
 
-`Hello Kasi Safety Nets,
+`Hello Sri Vardhan Safety Nets and Invisible Grills,
 
 I am interested in your safety net installation services in Bangalore.
 
